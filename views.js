@@ -4,7 +4,7 @@ const MOODS=[["😞","زعلان"],["😟","قلقان"],["😐","عادي"],["�
 const MOODCAT={1:"stress",2:"stress",3:"motivation",4:"study",5:"confidence"};
 const MOODCAT2={1:"confidence",2:"stress"};
 const BADGES=[["🌱","أول خطوة",()=>S.xp>=5],["🔥","3 أيام متتالية",()=>S.streak.best>=3],["🏆","7 أيام متتالية",()=>S.streak.best>=7],["📚","خلّصت 5 عروض",()=>Object.values(S.decks).filter(x=>x.done).length>=5],["🎯","أنجزت 10 أهداف",()=>S.goals.reduce((a,g)=>a+Object.keys(g.done||{}).length+(g.doneAt?1:0),0)>=10],["⏱️","10 جلسات تركيز",()=>Object.values(S.pomo).reduce((a,b)=>a+b,0)>=10],["📝","10 ملاحظات",()=>S.notes.length>=10],["🌙","7 أيام امتنان",()=>Object.keys(S.gratitude).length>=7],["⭐","مستوى 5",()=>level()>=5]];
-const CREDIT='<div class="credit">من تطوير محمد إبراهيم</div>';
+const CREDIT='<div class="credit">من تطوير محمد إبراهيم عبدالخالق عبد الغني</div>';
 const hasFaith=()=>S.profile.faith==="muslim"||S.profile.faith==="christian"||S.profile.faith==="both";
 const NAV=[["home","🏠","الرئيسية"],["tips","💡","النصائح"],["decks","🎞️","العروض"],["goals","🎯","أهدافي"],["me","👤","أنا"]];
 function dailyTip(){const ix=hash("tip"+today())%ALL.length;return ALL[ix]}

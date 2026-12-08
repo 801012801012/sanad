@@ -73,7 +73,7 @@ function openDeck(id,start){
   const d=DECKBY[id];if(!d)return;
   const sl=d.slides;let i=Math.min(start!=null?start:((S.decks[id]&&S.decks[id].pos)||0),sl.length-1);if(S.decks[id]&&S.decks[id].done&&start==null)i=0;
   const root=document.createElement("div");root.className="deck";root.style.setProperty("--dbg",d.bg||"#1e1b4b");
-  root.innerHTML='<div class="bar"><button class="dib" data-x aria-label="إغلاق">✕</button><b>'+E(d.title)+'</b><button class="dib" data-fav aria-label="مفضلة">☆</button><button class="dib" data-ol aria-label="القائمة">☰</button></div><div class="dprog"><i></i></div><div class="stage"></div><div class="foot"><button class="btn" data-prev>▶ السابق</button><span class="mut" style="color:#fff;min-width:56px;text-align:center" data-pg></span><button class="btn main" data-next>التالي ◀</button></div>';
+  root.innerHTML='<div class="bar"><button class="dib" data-x aria-label="إغلاق">✕</button><b>'+E(d.title)+'</b><button class="dib" data-fav aria-label="مفضلة">☆</button><button class="dib" data-ol aria-label="القائمة">☰</button></div><div class="credit-top" style="position:static;background:transparent;color:#fff;opacity:.75;padding:2px 12px 4px">من تطوير محمد إبراهيم عبدالخالق عبد الغني</div><div class="dprog"><i></i></div><div class="stage"></div><div class="foot"><button class="btn" data-prev>▶ السابق</button><span class="mut" style="color:#fff;min-width:56px;text-align:center" data-pg></span><button class="btn main" data-next>التالي ◀</button></div>';
   document.body.appendChild(root);document.body.style.overflow="hidden";
   const stage=$(".stage",root);let dir=1,timers=[],busy=0;
   const clearT=()=>{timers.forEach(clearTimeout);timers=[]};

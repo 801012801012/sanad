@@ -125,3 +125,6 @@ label{display:block;font-weight:700;margin:10px 0 4px}
 
 .ib[data-theme-toggle]{font-size:1.25rem}
 [data-theme=dark] .hero{box-shadow:0 6px 24px rgba(0,0,0,.5)}
+
+.credit-top{position:sticky;top:0;z-index:22;text-align:center;font-size:.72rem;font-weight:700;line-height:1.4;padding:3px 8px;background:var(--bg);color:var(--brand);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid var(--line)}
+.top{top:22px}
