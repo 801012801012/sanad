@@ -122,3 +122,6 @@ label{display:block;font-weight:700;margin:10px 0 4px}
 
 .credit{text-align:center;margin:22px 0 6px;font-weight:800;font-size:.95rem;color:var(--brand);letter-spacing:.2px;opacity:.9}
 .credit:before,.credit:after{content:'';display:inline-block;width:28px;height:2px;background:var(--line);vertical-align:middle;margin:0 10px;border-radius:2px}
+
+.ib[data-theme-toggle]{font-size:1.25rem}
+[data-theme=dark] .hero{box-shadow:0 6px 24px rgba(0,0,0,.5)}
